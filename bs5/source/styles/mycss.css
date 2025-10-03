@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css?family=Bricolage Grotesque&display=swap');
+
+html, body {
+  height: 100%;       /* растягиваем на весь экран */
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(180deg, #ad8ec2 0%, #caecf7 100%);
+    background-attachment: fixed; /* градиент фиксируется */
+    font-family: 'Bricolage Grotesque', serif;
+}
+
+.div col-lg-12, col-md-12 p {
+    color: black;
+}
+
+.nav-link {
+    color: rgb(100, 145, 230);
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(100, 145, 230);
+}
+
+.navbar-brand img {
+    width: 120px;
+    height: 40px;
+}
+
+.navbar-toggler {
+    background-color: gray;
+}
+
+.sidebar {
+    color: #2e009b;
+    background: linear-gradient(150deg, #e5adff 0%, #8f40c4 100%);
+     
+}
+.card a {
+    text-decoration: none;
+    color: #000;
+}
+
+.btn.btn-primary {
+    color: #fff;
+}
+
+.card {
+    min-height: 500px; /* подберите нужное значение */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-img-top {
+    height: 400px;      /* одинаковая высота для всех картинок */
+    object-fit: cover;  /* чтобы картинка не искажалась */
+    width: 100%;
+}
+
+footer {
+    background-color: rgb(59, 32, 32);
+}
+
+.footer-text {
+    color: white;
+}
+
+.media-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.carousel-item img {
+  width: 250px;   /* ширина изображения */
+  height: auto;   /* высота автоматически */
+  object-fit: contain; /* сохраняет пропорции */
+  margin: 0 auto; /* чтобы центрировалось */
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #333;
+}
+
+
+main {
+  flex: 1; /* занимает всё свободное место */
+}
+
+footer {
+  background: #222;    /* тёмный фон */
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
